@@ -1,0 +1,13 @@
+# Go build output
+/school-app
+*.exe
+*.test
+
+# Local API/browser session files
+cookies.txt
+big.json
+
+# Editor/OS files
+.vscode/
+.DS_Store
+Thumbs.db
